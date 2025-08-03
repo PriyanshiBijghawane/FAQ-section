@@ -1,0 +1,113 @@
+/* Reset and Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f8f9fa;
+  color: #333;
+  padding: 2rem;
+}
+
+/* FAQ Section */
+.faq-section {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+.faq-section h1 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #3c1631;
+  text-align: center;
+}
+
+.faq-section ul {
+  list-style: none;
+}
+
+.faq-section li {
+  margin-bottom: 1rem;
+  transition: background-color 0.3s;
+  padding: 1rem;
+  border-radius: 8px;
+  
+}
+.faq-section li:hover {
+  background-color: #ddf5bb;
+}
+
+.faq-section strong {
+  display: block;
+  font-weight: bold;
+  color: #100e27;
+  margin-bottom: 0.5rem;
+}
+
+.faq-section p {
+  padding-left: 0.5rem;
+}
+summary {
+  font-size: 1.1rem;
+  cursor: pointer;
+  padding: 0.75rem;
+  background: #e9fde3;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+summary:hover {
+  background: #deebfa;
+}
+
+details p {
+  padding: 0.75rem 1rem;
+  background: #e0f1f9;
+  border-radius: 6px;
+  margin-top: 0.5rem;
+  animation: slideDown 0.4s ease;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (max-width: 600px) {
+  .faq-container {
+    padding: 1rem;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .faq-list p {
+    font-size: 0.95rem;
+  }
+}
+
+/* Tablets */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .faq-container {
+    padding: 1.5rem;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+  }
+}
